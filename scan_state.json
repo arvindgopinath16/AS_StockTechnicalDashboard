@@ -1,48 +1,42 @@
 {
-  "asof": "2026-11-28 03:45 UTC",
+  "asof": "2026-12-01 10:23 UTC",
   "universe": 538,
-  "scored": 519,
+  "scored": 520,
   "r_default": 15.0,
   "top_buy": [
     "UBER",
-    "INTU",
     "DECK",
+    "INCY",
     "PGR",
-    "ADBE",
-    "MU",
+    "INTU",
     "BSX",
     "XYL",
+    "ADBE",
     "NVDA",
     "BKNG"
   ],
   "top_avoid": [
-    "GNRC",
+    "WELL",
+    "CPB",
     "RHI",
+    "AEE",
     "SWK",
-    "O",
-    "EXR",
-    "DOC",
     "TSN",
-    "CRWD",
-    "IFF",
-    "OXY"
+    "EXR",
+    "OXY",
+    "RVTY",
+    "PSA"
   ],
   "trim": [],
   "new_buy": [
-    "UBER",
-    "PGR",
-    "MU"
+    "INCY"
   ],
   "new_avoid": [
-    "GNRC",
-    "RHI",
-    "SWK",
-    "O",
-    "EXR",
-    "DOC",
-    "TSN",
-    "CRWD",
-    "IFF"
+    "WELL",
+    "CPB",
+    "AEE",
+    "RVTY",
+    "PSA"
   ],
   "new_trim": [],
   "buy_zone": [
