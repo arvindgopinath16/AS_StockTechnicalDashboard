@@ -1,51 +1,43 @@
 {
-  "asof": "2026-12-08 07:31 UTC",
+  "asof": "2026-12-09 06:16 UTC",
   "universe": 538,
   "scored": 520,
   "r_default": 15.0,
   "top_buy": [
-    "CINF",
     "INTU",
     "BSX",
-    "XYL",
     "ADBE",
     "NVDA",
     "MELI",
     "PDD",
     "MU",
-    "TSM"
+    "TSM",
+    "LULU",
+    "NFLX"
   ],
   "top_avoid": [
-    "LEN",
-    "WY",
-    "XEL",
-    "SNPS",
-    "AWK",
-    "BA",
     "MOS",
-    "LI",
-    "CPT",
-    "APD"
+    "LEN",
+    "BA",
+    "XEL",
+    "REGN",
+    "LYV",
+    "BLK",
+    "AEP",
+    "APD",
+    "BABA"
   ],
   "trim": [],
   "new_buy": [
-    "CINF",
-    "XYL",
-    "ADBE",
-    "NVDA",
-    "MELI",
-    "TSM"
+    "LULU",
+    "NFLX"
   ],
   "new_avoid": [
-    "WY",
-    "XEL",
-    "SNPS",
-    "AWK",
-    "BA",
-    "MOS",
-    "LI",
-    "CPT",
-    "APD"
+    "REGN",
+    "LYV",
+    "BLK",
+    "AEP",
+    "BABA"
   ],
   "new_trim": [],
   "buy_zone": [
@@ -76,11 +68,5 @@
     "XYL",
     "MOMO"
   ],
-  "new_buy_zone": [
-    "GEN",
-    "T",
-    "TTD",
-    "CINF",
-    "CTVA"
-  ]
+  "new_buy_zone": []
 }
