@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-09 06:16 UTC",
+  "asof": "2026-12-10 10:09 UTC",
   "universe": 538,
   "scored": 520,
   "r_default": 15.0,
@@ -7,10 +7,10 @@
     "INTU",
     "BSX",
     "ADBE",
-    "NVDA",
     "MELI",
     "PDD",
     "MU",
+    "NVDA",
     "TSM",
     "LULU",
     "NFLX"
@@ -19,25 +19,20 @@
     "MOS",
     "LEN",
     "BA",
+    "BAC",
     "XEL",
-    "REGN",
-    "LYV",
+    "AXON",
+    "SNPS",
     "BLK",
-    "AEP",
-    "APD",
-    "BABA"
+    "LYV",
+    "AEP"
   ],
   "trim": [],
-  "new_buy": [
-    "LULU",
-    "NFLX"
-  ],
+  "new_buy": [],
   "new_avoid": [
-    "REGN",
-    "LYV",
-    "BLK",
-    "AEP",
-    "BABA"
+    "BAC",
+    "AXON",
+    "SNPS"
   ],
   "new_trim": [],
   "buy_zone": [
@@ -60,7 +55,6 @@
     "CTVA",
     "DECK",
     "FSLR",
-    "PGR",
     "SMCI",
     "UBER",
     "UHS",
