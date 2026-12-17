@@ -1,46 +1,41 @@
 {
-  "asof": "2026-12-16 09:49 UTC",
+  "asof": "2026-12-17 02:04 UTC",
   "universe": 538,
   "scored": 520,
   "r_default": 15.0,
   "top_buy": [
-    "PGR",
     "CINF",
+    "PGR",
     "DECK",
     "ADBE",
     "INTU",
     "BSX",
-    "XYL",
     "NVDA",
-    "TSM",
-    "LULU"
+    "LULU",
+    "MELI",
+    "PDD"
   ],
   "top_avoid": [
     "WELL",
-    "GPC",
-    "EL",
     "GNRC",
-    "BA",
+    "EL",
+    "GPC",
+    "AXON",
     "DLR",
-    "CPT",
-    "RVTY",
     "DE",
-    "STLD"
+    "RVTY",
+    "VTR",
+    "XEL"
   ],
   "trim": [],
   "new_buy": [
-    "PGR",
-    "DECK"
+    "MELI",
+    "PDD"
   ],
   "new_avoid": [
-    "WELL",
-    "GPC",
-    "EL",
-    "GNRC",
-    "DLR",
-    "CPT",
-    "RVTY",
-    "STLD"
+    "AXON",
+    "VTR",
+    "XEL"
   ],
   "new_trim": [],
   "buy_zone": [
@@ -72,7 +67,5 @@
     "XYL",
     "MOMO"
   ],
-  "new_buy_zone": [
-    "NEM"
-  ]
+  "new_buy_zone": []
 }
